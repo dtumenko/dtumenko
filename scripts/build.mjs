@@ -563,7 +563,8 @@ const STATIC_PAGES = [
   { loc: "/work", changefreq: "monthly", priority: "0.9" },
   { loc: "/about", changefreq: "monthly", priority: "0.8" },
   { loc: "/contact", changefreq: "yearly", priority: "0.6" },
-  { loc: "/privacy-policy", changefreq: "yearly", priority: "0.2" },
+  // /privacy-policy is left out on purpose: the page carries meta robots
+  // noindex, and a sitemap should list only pages meant for the index.
 ];
 
 // Reuse the lastmod already published for a URL so untouched pages don't get a
