@@ -101,30 +101,29 @@
     },
     "images": [
       {
-        "match": "/assets/uploads/mtx19odo-3.jpg",
-        "src": "/assets/uploads/mtx19odo-3.jpg",
-        "alt": "Falco Gin editorial design — premium print booklet character illustration art direction"
+        "match": "/assets/uploads/my35stvs-falco-booklet-and-bottle.webp",
+        "src": "/assets/uploads/my35stvs-falco-booklet-and-bottle.webp",
+        "alt": "Falco Gin booklet standing next to the matte black gin bottle"
       },
       {
-        "match": "/assets/uploads/mtx0dxuc-2.jpg",
-        "src": "/assets/uploads/mtx0dxuc-2.jpg",
-        "alt": "Falco Gin print design — luxury booklet spread editorial layout Swiss premium spirit"
+        "match": "/assets/uploads/my35stvt-falco-founders-spread.webp",
+        "src": "/assets/uploads/my35stvt-falco-founders-spread.webp",
+        "alt": "Falco Gin booklet spread about the three founders, on a dark wood table"
       },
       {
-        "match": "/assets/uploads/mtx0e04b-1.jpg",
-        "src": "/assets/uploads/mtx0e04b-1.jpg",
-        "alt": "Falco Gin editorial design — multi-page print booklet art direction premium gin branding"
+        "match": "/assets/uploads/my35stvu-falco-packaging-spread.webp",
+        "src": "/assets/uploads/my35stvu-falco-packaging-spread.webp",
+        "alt": "Falco Gin booklet spread about the packaging, next to a glass of gin"
       },
       {
-        "match": "/assets/uploads/mtx2xwhx-42.jpg",
-        "src": "/assets/uploads/mtx2xwhx-42.jpg",
-        "alt": "Falco Gin art direction — atmospheric brand photography Swiss handcrafted gin identity"
+        "match": "/assets/uploads/my35stvv-falco-front-and-back.webp",
+        "src": "/assets/uploads/my35stvv-falco-front-and-back.webp",
+        "alt": "Front and back cover of the Falco Gin booklet"
       },
       {
-        "match": "image-41fd29d8",
-        "src": "/assets/images/opt/image-41fd29d8-1024.webp",
-        "alt": "Falco Gin print design — editorial booklet spread premium spirit visual identity",
-        "hidden": true
+        "match": "/assets/uploads/my35stvw-falco-cocktail-menu.webp",
+        "src": "/assets/uploads/my35stvw-falco-cocktail-menu.webp",
+        "alt": "Falco Gin cocktail menu on a dark wood table"
       },
       {
         "match": "image-f18bb9bc",
