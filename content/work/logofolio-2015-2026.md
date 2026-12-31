@@ -12,19 +12,19 @@ hero_image: /assets/uploads/mybzkd4f-tumbnail.jpg
 hero_focus: center
 gallery:
   - type: image
-    src: /assets/uploads/mybzkl32-warm-edit.jpg
+    src: /assets/uploads/myc6z2ay-warm-edit.jpg
     alt: ''
   - type: image
-    src: /assets/uploads/mybzkmy9-warm-edit-2.jpg
+    src: /assets/uploads/myc6z74l-warm-edit-2.jpg
     alt: ''
   - type: image
-    src: /assets/uploads/mybzkolw-warm-edit-3.jpg
+    src: /assets/uploads/myc6z8se-warm-edit-3.jpg
     alt: ''
   - type: image
-    src: /assets/uploads/mybzkrlr-warm-edit-4.jpg
+    src: /assets/uploads/myc6zajt-warm-edit-4.jpg
     alt: ''
   - type: image
-    src: /assets/uploads/mybzkv0c-warm-edit-5.jpg
+    src: /assets/uploads/myc6zc3k-warm-edit-5.jpg
     alt: ''
 ---
 
