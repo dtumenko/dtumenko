@@ -1,7 +1,7 @@
 ---
 title: Logofolio 2015-2026
 slug: logofolio-2015-2026
-status: Draft
+status: Live
 services:
   - Brand Identity
   - Logo Design
